@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="200" viewBox="0 0 960 200" role="img" aria-label="buntatoes — systems software, compilers, Linux and FreeBSD">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="0.7" opacity="0.55"/>
+    </pattern>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e62429"/>
+      <stop offset="45%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a0d12"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <radialGradient id="h-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e62429" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#e62429" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .cursor { animation: blink 1.1s steps(1, end) infinite; }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+      @media (prefers-reduced-motion: reduce) {
+        .cursor { animation: none; opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <rect width="960" height="200" rx="14" fill="url(#bg)"/>
+  <rect width="960" height="200" rx="14" fill="url(#grid)"/>
+  <circle cx="838" cy="100" r="96" fill="url(#h-glow)"/>
+  <rect x="0.5" y="0.5" width="959" height="199" rx="13.5" fill="none" stroke="#263244"/>
+
+  <rect x="40" y="34" width="120" height="3" rx="1.5" fill="url(#accent)"/>
+
+  <text x="40" y="64" class="mono" font-size="13" fill="#94a3b8" letter-spacing="1.4">LINUX · FREEBSD · X86_64 · AARCH64</text>
+
+  <text x="40" y="114" class="mono" font-size="44" font-weight="700" fill="#f8fafc" letter-spacing="-0.5">&gt; buntatoes</text>
+  <rect x="336" y="82" width="16" height="34" rx="2" fill="#e62429" class="cursor"/>
+
+  <text x="40" y="148" class="mono" font-size="16" fill="#cbd5e1">Independent developer building compilers, runtimes, and systems tooling.</text>
+
+  <g class="mono" font-size="12" fill="#94a3b8">
+    <rect x="40" y="164" width="66" height="22" rx="6" fill="#172030" stroke="#2b3a50"/>
+    <text x="73" y="179" text-anchor="middle" fill="#fca5a5">H / HV</text>
+
+    <rect x="114" y="164" width="76" height="22" rx="6" fill="#172030" stroke="#2b3a50"/>
+    <text x="152" y="179" text-anchor="middle" fill="#cbd5e1">C / ASM</text>
+
+    <rect x="198" y="164" width="84" height="22" rx="6" fill="#172030" stroke="#2b3a50"/>
+    <text x="240" y="179" text-anchor="middle" fill="#93c5fd">OCaml 5</text>
+
+    <rect x="290" y="164" width="98" height="22" rx="6" fill="#172030" stroke="#2b3a50"/>
+    <text x="339" y="179" text-anchor="middle" fill="#cbd5e1">Scala 3 / F#</text>
+  </g>
+
+  <g transform="translate(838, 100) scale(0.42) translate(-256, -256)">
+    <path d="M 126.00 130.00 C 126.00 117.85 135.85 108.00 148.00 108.00 L 176.00 108.00 C 188.15 108.00 198.00 117.85 198.00 130.00 L 198.00 382.00 C 198.00 394.15 188.15 404.00 176.00 404.00 L 148.00 404.00 C 135.85 404.00 126.00 394.15 126.00 382.00 Z" fill="#E62429"/>
+    <path d="M 314.00 130.00 C 314.00 117.85 323.85 108.00 336.00 108.00 L 364.00 108.00 C 376.15 108.00 386.00 117.85 386.00 130.00 L 386.00 382.00 C 386.00 394.15 376.15 404.00 364.00 404.00 L 336.00 404.00 C 323.85 404.00 314.00 394.15 314.00 382.00 Z" fill="#E62429"/>
+    <path d="M 218.00 246.04 L 294.00 219.96 L 294.00 277.96 L 218.00 304.04 Z" fill="#E62429"/>
+  </g>
+</svg>
