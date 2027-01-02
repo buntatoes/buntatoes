@@ -36,8 +36,8 @@
 
 | Project | License | What it does |
 | :--- | :---: | :--- |
-| **[h-lang](https://github.com/hlangdev/h-lang)** | [![Apache-2.0](https://img.shields.io/badge/Apache--2.0-blue.svg)](https://github.com/hlangdev/h-lang/blob/main/LICENSE) | Self-hosted systems language (`hlc`) with static typing, nil safety, optional GC, LLVM/C11 backends, and freestanding WebAssembly. |
-| **[hv-lang](https://github.com/hlangdev/hv-lang)** | [![Apache-2.0](https://img.shields.io/badge/Apache--2.0-blue.svg)](https://github.com/hlangdev/hv-lang/blob/main/LICENSE) | Security-hardened userspace dialect of H (`hvc`) with Broker/Target OS sandboxing, provenance tracking, and verified policy bytecode. |
+| **[H](https://github.com/hlangdev/H)** | [![Apache-2.0](https://img.shields.io/badge/Apache--2.0-blue.svg)](https://github.com/hlangdev/H/blob/main/LICENSE) | Self-hosted systems language (`hlc`) with static typing, nil safety, optional GC, LLVM/C11 backends, and freestanding WebAssembly. |
+| **[HV](https://github.com/hlangdev/HV)** | [![Apache-2.0](https://img.shields.io/badge/Apache--2.0-blue.svg)](https://github.com/hlangdev/HV/blob/main/LICENSE) | Security-hardened userspace dialect of H (`hvc`) with Broker/Target OS sandboxing, provenance tracking, and verified policy bytecode. |
 | **[hbench](https://github.com/hlangdev/hbench)** | [![BSD-3-Clause](https://img.shields.io/badge/BSD_3--Clause-green.svg)](https://github.com/hlangdev/hbench/blob/main/LICENSE) | Cross-language speed, Peak RSS memory, and equal-program code conciseness suite powering [langbench.org](https://langbench.org). |
 
 </details>
@@ -112,7 +112,7 @@ flowchart LR
 curl -fsSL https://h-lang.dev/install.sh | sh
 
 # Install HV (requires hlc)
-curl -fsSL https://raw.githubusercontent.com/hlangdev/hv-lang/main/scripts/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/hlangdev/HV/main/scripts/install.sh | sh
 
 # Homebrew (Linux & macOS)
 brew tap hlangdev/hlang
